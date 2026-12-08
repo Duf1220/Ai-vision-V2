@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "acr-shm"
+version = "0.1.0"
+description = "Read-only telemetry reader for Assetto Corsa Rally (shared memory, Windows)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+urls = { Homepage = "https://github.com/Duf1220/Ai-vision-V2", Video = "https://youtu.be/xhcYPIQl7c0" }
+keywords = ["assetto corsa rally", "telemetry", "shared memory", "sim racing"]
+classifiers = [
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+acr-shm = "acr_shm.__main__:main"
+
+[tool.setuptools]
+packages = ["acr_shm"]
