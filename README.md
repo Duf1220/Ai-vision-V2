@@ -87,9 +87,8 @@ and **cwmbiga** (Cwmbiga, Wales).
 With *Učit se z jízdy* (learn from the run) ticked, the driver gets a little faster after every
 clean run and slows down where it ran wide.
 
-**What to expect.** With the unmodified game, the best recorded time of this build on Loutraki is
-7:21.7. The 6:37.9 run in the video was driven with a modified car setup (more power and grip),
-which is not part of the download.
+**What to expect.** The best recorded time of the included Loutraki line is 7:21.7. The driver
+keeps learning from every run.
 
 ### Other stages, other cars, driving by camera
 
